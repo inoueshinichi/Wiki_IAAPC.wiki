@@ -12,17 +12,17 @@
 ```            
 ------------ [1] ID / Password.       ------------------
 |          | -----------------------> | Authentication |                    
-| PC/Phone | [2] Redirect Page        | Provider       |. [6] Authentication.   ------------------
+| PC/Phone | [2] Redirect Page        | Provider       |. [4] Authentication.   ------------------
 |          | <----------------------- |                | <--------------------> | Authentication |
-|          | [4] Agree                |                |                        | Provider DB.   |
+|          | [3] Agree                |                |                        | Provider DB.   |
 |.         | -----------------------> |                |                        ------------------
-|          | [7] Access Token         |                |
+|          | [5] Access Token         |                |
 ------------ <----------------------- ------------------
     ↑   |
     |.  |
-    |   |   [8] Access Token           -------------------                      ---------------  
-    |   -----------------------------> |   Web Service   |  [9] Authorization.  | Web Service |
-    |       [10] Service               |                 | <------------------> | DB          |
+    |   |   [6] Access Token           -------------------                      ---------------  
+    |   -----------------------------> |   Web Service   |  [7] Authorization.  | Web Service |
+    |       [8] Service                |                 | <------------------> | DB          |
     ---------------------------------- -------------------                      ---------------
 
 ```
